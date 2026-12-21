@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#17283c" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Senja Kos — Game Kehidupan</title>
+  <link rel="icon" href="game_assets/characters/hero_chibi.webp" type="image/webp" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game">
+    <canvas id="world" aria-label="Area permainan"></canvas>
+
+    <header class="topbar">
+      <button id="pauseBtn" class="icon-button" aria-label="Jeda">
+        <img src="game_assets/ui/btn_pause_orange.webp" alt="" />
+      </button>
+      <section class="status-card" aria-label="Status karakter">
+        <div class="avatar"><img id="portrait" src="game_assets/characters/hero_chibi.webp" alt="Raka" /></div>
+        <div class="bars">
+          <div class="bar-row"><span>Energi</span><div class="bar"><i id="energyBar"></i></div></div>
+          <div class="bar-row"><span>Lapar</span><div class="bar hunger"><i id="hungerBar"></i></div></div>
+        </div>
+      </section>
+      <div class="day-card">
+        <strong id="dayLabel">Hari 1</strong>
+        <span id="timeLabel">07:30</span>
+      </div>
+      <div class="money-card">Rp <strong id="moneyLabel">150.000</strong></div>
+    </header>
+
+    <section id="questPanel" class="quest-panel">
+      <div class="quest-title"><span>Tugas Hari Ini</span><b id="questCount">0/3</b></div>
+      <button class="quest" data-task="room">
+        <i>✓</i><span>Rapikan kamar</span><b>+Rp 15.000</b>
+      </button>
+      <button class="quest" data-task="work">
+        <i></i><span>Kerjakan sampingan</span><b>+Rp 45.000</b>
+      </button>
+      <button class="quest" data-task="meal">
+        <i></i><span>Makan siang</span><b>+Energi</b>
+      </button>
+    </section>
+
+    <aside id="mapCard" class="map-card" aria-label="Peta lokasi">
+      <img src="game_assets/ui/icon_map.webp" alt="" />
+      <div><strong>Sekitar Kos</strong><span id="locationLabel">Halaman depan</span></div>
+    </aside>
+
+    <div id="prompt" class="prompt" hidden>
+      <span id="promptKey">A</span>
+      <strong id="promptText">Interaksi</strong>
+    </div>
+
+    <div class="mobile-controls" aria-label="Kontrol sentuh">
+      <div id="joystick" class="joystick">
+        <div id="stick" class="stick"></div>
+      </div>
+      <button id="actionBtn" class="action-button" aria-label="Aksi">A</button>
+    </div>
+
+    <section id="toast" class="toast" role="status"></section>
+  </main>
+
+  <div id="dialog" class="dialog-backdrop" hidden>
+    <article class="dialog-card">
+      <img id="dialogPortrait" src="game_assets/portraits/hero_expressions/hero_expressions_02.webp" alt="" />
+      <div class="dialog-copy">
+        <strong id="dialogName">Raka</strong>
+        <p id="dialogText"></p>
+      </div>
+      <button id="dialogNext" aria-label="Lanjutkan">Lanjut</button>
+    </article>
+  </div>
+
+  <div id="pauseMenu" class="pause-backdrop" hidden>
+    <article class="pause-card">
+      <h1>Senja Kos</h1>
+      <button id="resumeBtn">Lanjut Bermain</button>
+      <button id="soundBtn">Suara: Hidup</button>
+      <button id="saveBtn">Simpan Game</button>
+    </article>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

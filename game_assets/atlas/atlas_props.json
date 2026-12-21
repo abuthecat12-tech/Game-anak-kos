@@ -1,0 +1,638 @@
+{
+ "frames": {
+  "tree_banana": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 619,
+    "h": 675
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 619,
+    "h": 675
+   },
+   "sourceSize": {
+    "w": 619,
+    "h": 675
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "fence_post": {
+   "frame": {
+    "x": 623,
+    "y": 2,
+    "w": 50,
+    "h": 674
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 674
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 674
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "tree_oak": {
+   "frame": {
+    "x": 675,
+    "y": 2,
+    "w": 626,
+    "h": 669
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 626,
+    "h": 669
+   },
+   "sourceSize": {
+    "w": 626,
+    "h": 669
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "tree_tall": {
+   "frame": {
+    "x": 1303,
+    "y": 2,
+    "w": 353,
+    "h": 667
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 353,
+    "h": 667
+   },
+   "sourceSize": {
+    "w": 353,
+    "h": 667
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "stairs_wood": {
+   "frame": {
+    "x": 1658,
+    "y": 2,
+    "w": 370,
+    "h": 663
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 370,
+    "h": 663
+   },
+   "sourceSize": {
+    "w": 370,
+    "h": 663
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "utility_pole": {
+   "frame": {
+    "x": 2030,
+    "y": 2,
+    "w": 480,
+    "h": 647
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 480,
+    "h": 647
+   },
+   "sourceSize": {
+    "w": 480,
+    "h": 647
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "potted_palm": {
+   "frame": {
+    "x": 2512,
+    "y": 2,
+    "w": 535,
+    "h": 640
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 535,
+    "h": 640
+   },
+   "sourceSize": {
+    "w": 535,
+    "h": 640
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "flag_indonesia": {
+   "frame": {
+    "x": 3049,
+    "y": 2,
+    "w": 366,
+    "h": 611
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 366,
+    "h": 611
+   },
+   "sourceSize": {
+    "w": 366,
+    "h": 611
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "street_lamp": {
+   "frame": {
+    "x": 3417,
+    "y": 2,
+    "w": 193,
+    "h": 611
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 193,
+    "h": 611
+   },
+   "sourceSize": {
+    "w": 193,
+    "h": 611
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "gerobak_food_cart": {
+   "frame": {
+    "x": 2,
+    "y": 679,
+    "w": 530,
+    "h": 605
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 530,
+    "h": 605
+   },
+   "sourceSize": {
+    "w": 530,
+    "h": 605
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bulletin_board": {
+   "frame": {
+    "x": 534,
+    "y": 679,
+    "w": 670,
+    "h": 592
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 670,
+    "h": 592
+   },
+   "sourceSize": {
+    "w": 670,
+    "h": 592
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "motorbike_red": {
+   "frame": {
+    "x": 1206,
+    "y": 679,
+    "w": 592,
+    "h": 574
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 592,
+    "h": 574
+   },
+   "sourceSize": {
+    "w": 592,
+    "h": 574
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "rock_large": {
+   "frame": {
+    "x": 1800,
+    "y": 679,
+    "w": 628,
+    "h": 502
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 628,
+    "h": 502
+   },
+   "sourceSize": {
+    "w": 628,
+    "h": 502
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "flower_pink_01": {
+   "frame": {
+    "x": 2430,
+    "y": 679,
+    "w": 277,
+    "h": 493
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 277,
+    "h": 493
+   },
+   "sourceSize": {
+    "w": 277,
+    "h": 493
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "flower_pink_02": {
+   "frame": {
+    "x": 2709,
+    "y": 679,
+    "w": 277,
+    "h": 493
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 277,
+    "h": 493
+   },
+   "sourceSize": {
+    "w": 277,
+    "h": 493
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "flower_pink_03": {
+   "frame": {
+    "x": 2988,
+    "y": 679,
+    "w": 277,
+    "h": 493
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 277,
+    "h": 493
+   },
+   "sourceSize": {
+    "w": 277,
+    "h": 493
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "flower_pink_04": {
+   "frame": {
+    "x": 3267,
+    "y": 679,
+    "w": 277,
+    "h": 493
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 277,
+    "h": 493
+   },
+   "sourceSize": {
+    "w": 277,
+    "h": 493
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bush_flowering": {
+   "frame": {
+    "x": 2,
+    "y": 1286,
+    "w": 592,
+    "h": 487
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 592,
+    "h": 487
+   },
+   "sourceSize": {
+    "w": 592,
+    "h": 487
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "tree_leafy": {
+   "frame": {
+    "x": 596,
+    "y": 1286,
+    "w": 415,
+    "h": 471
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 415,
+    "h": 471
+   },
+   "sourceSize": {
+    "w": 415,
+    "h": 471
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "trash_bin_blue": {
+   "frame": {
+    "x": 1013,
+    "y": 1286,
+    "w": 298,
+    "h": 466
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 298,
+    "h": 466
+   },
+   "sourceSize": {
+    "w": 298,
+    "h": 466
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bridge_wood": {
+   "frame": {
+    "x": 1313,
+    "y": 1286,
+    "w": 1131,
+    "h": 422
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1131,
+    "h": 422
+   },
+   "sourceSize": {
+    "w": 1131,
+    "h": 422
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "stone_cistern": {
+   "frame": {
+    "x": 2446,
+    "y": 1286,
+    "w": 1028,
+    "h": 408
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1028,
+    "h": 408
+   },
+   "sourceSize": {
+    "w": 1028,
+    "h": 408
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "grass_tuft": {
+   "frame": {
+    "x": 3476,
+    "y": 1286,
+    "w": 456,
+    "h": 342
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 456,
+    "h": 342
+   },
+   "sourceSize": {
+    "w": 456,
+    "h": 342
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "clothesline": {
+   "frame": {
+    "x": 2,
+    "y": 1775,
+    "w": 988,
+    "h": 340
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 988,
+    "h": 340
+   },
+   "sourceSize": {
+    "w": 988,
+    "h": 340
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "fence_wood": {
+   "frame": {
+    "x": 992,
+    "y": 1775,
+    "w": 1068,
+    "h": 181
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1068,
+    "h": 181
+   },
+   "sourceSize": {
+    "w": 1068,
+    "h": 181
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "fence_wood_b": {
+   "frame": {
+    "x": 2062,
+    "y": 1775,
+    "w": 821,
+    "h": 107
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 821,
+    "h": 107
+   },
+   "sourceSize": {
+    "w": 821,
+    "h": 107
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "game_assets pipeline",
+  "image": "atlas_props.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 3934,
+   "h": 2117
+  },
+  "scale": "1"
+ }
+}
