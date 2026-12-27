@@ -1,18 +1,12 @@
-# Senja Kos
+# Anak Kos Kampung — Android
 
-Game kehidupan harian bertema kos yang responsif untuk Android, tablet, desktop, dan
-keyboard.
+Game web dibungkus menjadi aplikasi Android fullscreen (landscape) dengan WebView. Aset game disalin ke dalam APK sehingga permainan dapat berjalan offline.
 
-## Jalankan
+## Build APK otomatis
+1. Buka tab **Actions** di GitHub.
+2. Pilih **Build Android APK**.
+3. Tekan **Run workflow** atau tunggu build selesai setelah commit.
+4. Buka hasil workflow dan unduh artifact **Anak-Kos-Kampung-APK**.
+5. Ekstrak ZIP artifact, lalu pasang `app-debug.apk` di Android.
 
-```bash
-python3 -m http.server 4173
-```
-
-Buka `http://localhost:4173`. Untuk Android, pilih **Tambahkan ke layar utama** dari
-browser agar game berjalan sebagai PWA layar-penuh.
-
-## Kontrol
-
-- Android: joystick kiri dan tombol aksi kanan
-- Keyboard: `WASD` atau panah, `E`/`Enter`/`Space` untuk interaksi
+Build ini menghasilkan APK debug untuk pengujian, belum APK release bertanda tangan.
