@@ -1,0 +1,50 @@
+name: Build Android APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare offline game assets
+        run: |
+          mkdir -p app/src/main/assets/www
+          cp index.html game.js style.css manifest.webmanifest app/src/main/assets/www/
+          if [ -d game_assets ]; then
+            cp -R game_assets app/src/main/assets/www/
+          elif [ -f game_assets.zip ]; then
+            unzip -q game_assets.zip -d app/src/main/assets/www/
+          else
+            echo "Game assets folder/archive is missing" >&2
+            exit 1
+          fi
+          test -f app/src/main/assets/www/index.html
+          test -d app/src/main/assets/www/game_assets
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build debug APK
+        run: gradle --no-daemon assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Anak-Kos-Kampung-APK
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
